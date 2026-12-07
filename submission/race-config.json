@@ -1,1 +1,6 @@
-{"team": "", "engine": "", "opt": "", "set": ""}
+{
+    "team": "T110",
+    "engine": "pg-hnsw",
+    "opt": "m=8,ef_construction=40",
+    "set": "ef_search=65"
+}
